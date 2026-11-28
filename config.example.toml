@@ -1,0 +1,56 @@
+# Carillon configuration.
+# Copy to <plugin data>/config.toml to change values; that file is seeded for
+# you on first run. Empty sound paths turn a trigger off.
+#
+# `@plugin/` is this plugin's folder; other relative paths resolve next to
+# this config file.
+
+# all | primary | silent | active
+# auto | ja | en
+language = "auto"
+route = "all"
+device_name = ""
+enabled = true
+master_volume = 1.0
+
+# Trigger sounds.
+alert = "@plugin/sounds/alert.wav"
+waiting = "@plugin/sounds/waiting.wav"
+yield = "@plugin/sounds/yield.wav"
+done = "@plugin/sounds/done.wav"
+failed = "@plugin/sounds/failed.wav"
+exit = "@plugin/sounds/exit.wav"
+long_run = "@plugin/sounds/long_run.wav"
+disconnect = "@plugin/sounds/disconnect.wav"
+
+# Per-trigger volume, 0.0 to 1.0.
+alert_volume = 0.8
+waiting_volume = 0.8
+yield_volume = 0.6
+done_volume = 0.5
+failed_volume = 0.7
+exit_volume = 0.7
+long_run_volume = 0.45
+disconnect_volume = 0.7
+
+# Only chime for panes this window is not looking at.
+only_unfocused = true
+
+# priority | drop | fifo
+queue = "priority"
+queue_size = 1
+
+# A command that ran at least this long chimes done.
+done_min_seconds = 30
+
+# A command still running this long chimes long_run (0 disables).
+long_run_minutes = 30
+
+# "22:00-08:00" (local time); empty disables.
+quiet_hours = ""
+
+# route = "active": how recently this device saw input (seconds).
+active_within_seconds = 600
+
+# Stop a player that outlives this.
+max_sound_seconds = 20

@@ -1,0 +1,7 @@
+schema = 1
+id = "carillon"
+name = "Carillon"
+version = "0.1.0"
+description = "Sounds for the moments Tern needs you: alerts, agents, commands and hosts."
+icon = "bell"
+window = "src/window.luau"
