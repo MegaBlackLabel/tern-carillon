@@ -110,7 +110,7 @@ Settings changed from the palette are stored as overrides in Tern's plugin
 |---|---|
 | `alert` | a pane raises an unseen alert (bell or other attention) |
 | `waiting` | an agent enters `waiting_input` |
-| `yield` | an agent returns to `idle` |
+| `yield` | an agent returns to `idle` (uses the `done` sound by default) |
 | `done` | a command ran at least `done_min_seconds` |
 | `failed` | an agent failed or a command exited non-zero |
 | `exit` | a pane's program exited |

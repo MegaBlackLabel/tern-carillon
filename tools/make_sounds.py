@@ -154,17 +154,16 @@ def main() -> None:
     ])
     write("waiting", finish(soften(room(waiting))))
 
-    # yield: one low-mid note. Nothing else is a single note in this register.
-    yield_sound = tone(392.00, 0.00, 0.42, 0.46, 4.4, BELL)
-    write("yield", finish(soften(room(yield_sound))))
-
     # done: a rising three-note arpeggio, clearly "finished".
     done = mix([
         tone(392.00, 0.00, 0.16, 0.42, 5.2, BELL),
         tone(493.88, 0.10, 0.16, 0.42, 5.0, BELL),
         tone(587.33, 0.20, 0.40, 0.46, 4.4, BELL),
     ])
-    write("done", finish(soften(room(done))))
+    done_audio = finish(soften(room(done)))
+    write("done", done_audio)
+    # yield deliberately shares the finished sound.
+    write("yield", done_audio)
 
     # failed: a low descending minor triad (A3-F3-D3). Consonant, but the
     # falling shape and dark register say "did not work" without dissonance.
